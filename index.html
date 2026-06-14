@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AquaVision | AI-Tauchbrille</title>
+    <meta name="description" content="AquaVision AI-powered scuba diving glasses with fish and coral reef detection.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#product" aria-label="AquaVision home">
+        <span class="brand-mark">AV</span>
+        <span>AquaVision</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#product" data-i18n="navProduct">Produkt</a>
+        <a href="#offers" data-i18n="navOffers">Angebote</a>
+        <a href="#checkout" data-i18n="navCheckout">Checkout</a>
+      </nav>
+      <div class="header-actions">
+        <div class="segmented" aria-label="Language selector">
+          <button class="is-active" type="button" data-lang="de">DE</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle light mode">
+          <span class="sun">☼</span>
+          <span class="moon">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="product">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="eyebrow">KI-Tauchbrille aus Deutschland</p>
+          <h1 data-i18n="heroTitle">Erkenne Fische und Korallen, ohne den Blick vom Riff zu nehmen.</h1>
+          <p class="hero-lede" data-i18n="heroText">
+            AquaVision blendet Artenhinweise direkt im Glas ein: Fischtypen, Korallenriffe, Distanzpunkte und ruhige Navigationssignale fuer sichere, neugierige Tauchgaenge.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#offers" data-i18n="chooseOffer">Angebot waehlen</a>
+            <a class="button ghost" href="#checkout" data-i18n="mockCheckout">Checkout testen</a>
+          </div>
+          <dl class="trust-row" aria-label="Company facts">
+            <div>
+              <dt data-i18n="stockLabel">Lager</dt>
+              <dd><span id="stockHero">10</span> <span data-i18n="left">verfuegbar</span></dd>
+            </div>
+            <div>
+              <dt data-i18n="basedIn">Firmensitz</dt>
+              <dd data-i18n="nuremberg">Nuernberg, Deutschland</dd>
+            </div>
+            <div>
+              <dt data-i18n="madeIn">Fertigung</dt>
+              <dd data-i18n="shenzhen">Shenzhen, China</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="gallery-shell reveal">
+          <div class="gallery-frame">
+            <img id="mainImage" src="assets/images/aquavision-hero.png" alt="AquaVision AI scuba diving glasses in a dark ocean studio">
+            <div class="hud-chip top"><span></span><strong data-i18n="hudFish">Fisch-ID aktiv</strong></div>
+            <div class="hud-chip bottom"><span></span><strong data-i18n="hudCoral">Korallen-Scan</strong></div>
+          </div>
+          <div class="gallery-controls" aria-label="Product images">
+            <button class="thumb is-active" type="button" data-image="assets/images/aquavision-hero.png" data-alt-de="AquaVision KI-Tauchbrille im dunklen Ozean-Studio" data-alt-en="AquaVision AI scuba diving glasses in a dark ocean studio">
+              <img src="assets/images/aquavision-hero.png" alt="">
+            </button>
+            <button class="thumb" type="button" data-image="assets/images/aquavision-dive.png" data-alt-de="Taucher mit AquaVision Brille am Riff" data-alt-en="Diver wearing AquaVision glasses near a reef">
+              <img src="assets/images/aquavision-dive.png" alt="">
+            </button>
+            <button class="thumb" type="button" data-image="assets/images/aquavision-lens.png" data-alt-de="Nahaufnahme der AquaVision Display-Linse" data-alt-en="Close-up of the AquaVision display lens">
+              <img src="assets/images/aquavision-lens.png" alt="">
+            </button>
+            <button class="thumb" type="button" data-image="assets/images/aquavision-bundle.png" data-alt-de="AquaVision Bundle mit drei Brillen" data-alt-en="AquaVision bundle with three glasses">
+              <img src="assets/images/aquavision-bundle.png" alt="">
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip reveal" aria-label="Product highlights">
+        <article>
+          <span>01</span>
+          <h2 data-i18n="featureOneTitle">Arten-Erkennung</h2>
+          <p data-i18n="featureOneText">KI erkennt typische Fischarten und Riffstrukturen und zeigt Hinweise als ruhige Overlays.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2 data-i18n="featureTwoTitle">Unterwasser-HUD</h2>
+          <p data-i18n="featureTwoText">Ein kontrastreiches Glasdisplay bleibt auch bei wechselndem Licht gut lesbar.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2 data-i18n="featureThreeTitle">Fuer Teams skalierbar</h2>
+          <p data-i18n="featureThreeText">Einzelkauf, Familienpaket oder Schulset mit automatischer Preisstaffel.</p>
+        </article>
+      </section>
+
+      <section class="offers-section" id="offers">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="pricingEyebrow">Angebote</p>
+          <h2 data-i18n="pricingTitle">Waehle die passende Tauchcrew-Groesse.</h2>
+          <p data-i18n="pricingText">Der Lagerbestand ist auf 10 Einheiten gesetzt. Bei groesseren Mengen informieren wir dich direkt vor dem Checkout.</p>
+        </div>
+        <div class="offer-grid reveal">
+          <button class="offer-card is-selected" type="button" data-package="single">
+            <span class="offer-tag" data-i18n="singleTag">Einsteiger</span>
+            <h3 data-i18n="singleTitle">1 Brille</h3>
+            <p><strong>199,99 €</strong> <span data-i18n="perGlass">pro Brille</span></p>
+            <small data-i18n="singleText">Perfekt fuer einzelne Entdecker.</small>
+          </button>
+          <button class="offer-card" type="button" data-package="family">
+            <span class="offer-tag" data-i18n="familyTag">Familien</span>
+            <h3 data-i18n="familyTitle">3 Brillen</h3>
+            <p><strong>180,00 €</strong> <span data-i18n="perGlass">pro Brille</span></p>
+            <small data-i18n="familyText">Gemeinsam tauchen, gemeinsam lernen.</small>
+          </button>
+          <button class="offer-card" type="button" data-package="school">
+            <span class="offer-tag" data-i18n="schoolTag">Tauchschulen</span>
+            <h3 data-i18n="schoolTitle">15 Brillen</h3>
+            <p><strong>160,00 €</strong> <span data-i18n="perGlass">pro Brille</span></p>
+            <small data-i18n="schoolText">Fuer Kurse und gefuehrte Gruppen.</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="checkout-shell" id="checkout">
+        <aside class="cart-panel reveal" aria-label="Order summary">
+          <p class="eyebrow" data-i18n="cartEyebrow">Warenkorb</p>
+          <h2 data-i18n="summaryTitle">AquaVision Pro</h2>
+          <p class="muted" data-i18n="summaryText">KI-Tauchbrille mit Fisch- und Korallenriff-Erkennung.</p>
+
+          <div class="quantity-row">
+            <label for="quantity" data-i18n="quantity">Menge</label>
+            <div class="stepper">
+              <button type="button" id="decreaseQty" aria-label="Decrease quantity">−</button>
+              <input id="quantity" type="number" min="1" value="1" inputmode="numeric">
+              <button type="button" id="increaseQty" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <div class="stock-meter" aria-live="polite">
+            <div>
+              <span data-i18n="stockRemaining">Verbleibender Bestand</span>
+              <strong id="stockText">10 / 10</strong>
+            </div>
+            <meter id="stockMeter" min="0" max="10" value="10"></meter>
+          </div>
+          <p class="stock-alert" id="stockAlert" role="alert"></p>
+
+          <div class="price-lines">
+            <div><span data-i18n="unitPrice">Stueckpreis</span><strong id="unitPrice">199,99 €</strong></div>
+            <div><span data-i18n="subtotal">Zwischensumme</span><strong id="subtotal">199,99 €</strong></div>
+            <div><span data-i18n="shipping">Versand</span><strong data-i18n="free">Kostenlos</strong></div>
+            <div class="total"><span data-i18n="total">Gesamt</span><strong id="total">199,99 €</strong></div>
+          </div>
+        </aside>
+
+        <div class="checkout-card reveal">
+          <div class="checkout-steps" aria-label="Checkout steps">
+            <button class="step is-active" type="button" data-step="0"><span>1</span><em data-i18n="stepCustomer">Kunde</em></button>
+            <button class="step" type="button" data-step="1"><span>2</span><em data-i18n="stepPayment">Zahlung</em></button>
+            <button class="step" type="button" data-step="2"><span>3</span><em data-i18n="stepConfirm">Bestaetigung</em></button>
+          </div>
+
+          <form class="checkout-form" id="checkoutForm">
+            <section class="checkout-page is-active" data-page="0">
+              <h2 data-i18n="customerTitle">Kundeninformationen</h2>
+              <div class="form-grid">
+                <label>
+                  <span data-i18n="firstName">Vorname</span>
+                  <input name="firstName" autocomplete="given-name" required>
+                </label>
+                <label>
+                  <span data-i18n="lastName">Nachname</span>
+                  <input name="lastName" autocomplete="family-name" required>
+                </label>
+                <label class="wide">
+                  <span data-i18n="email">E-Mail</span>
+                  <input name="email" type="email" autocomplete="email" required>
+                </label>
+                <label class="wide">
+                  <span data-i18n="deliveryAddress">Lieferadresse</span>
+                  <input name="deliveryAddress" autocomplete="shipping street-address" required>
+                </label>
+                <label>
+                  <span data-i18n="city">Stadt</span>
+                  <input name="city" autocomplete="shipping address-level2" required>
+                </label>
+                <label>
+                  <span data-i18n="postal">PLZ</span>
+                  <input name="postal" autocomplete="shipping postal-code" required>
+                </label>
+                <label class="check wide">
+                  <input id="sameAddress" type="checkbox" checked>
+                  <span data-i18n="sameBilling">Rechnungsadresse entspricht der Lieferadresse</span>
+                </label>
+                <label class="wide billing-field is-hidden">
+                  <span data-i18n="billingAddress">Rechnungsadresse</span>
+                  <input name="billingAddress" autocomplete="billing street-address">
+                </label>
+              </div>
+            </section>
+
+            <section class="checkout-page" data-page="1">
+              <h2 data-i18n="paymentTitle">Zahlungsinformationen</h2>
+              <p class="muted" data-i18n="paymentHelp">Mock-Zahlung: Nutze die Testkarte 4242 4242 4242 4242.</p>
+              <div class="card-preview" aria-hidden="true">
+                <span>AquaVision Pay</span>
+                <strong id="cardPreview">4242 •••• •••• 4242</strong>
+                <small>TEST CARD</small>
+              </div>
+              <div class="form-grid">
+                <label class="wide">
+                  <span data-i18n="cardName">Name auf der Karte</span>
+                  <input name="cardName" autocomplete="cc-name" required>
+                </label>
+                <label class="wide">
+                  <span data-i18n="cardNumber">Kartennummer</span>
+                  <input id="cardNumber" name="cardNumber" inputmode="numeric" value="4242 4242 4242 4242" autocomplete="cc-number" required>
+                </label>
+                <label>
+                  <span data-i18n="expiry">Gueltig bis</span>
+                  <input name="expiry" placeholder="12/30" autocomplete="cc-exp" required>
+                </label>
+                <label>
+                  <span>CVC</span>
+                  <input name="cvc" inputmode="numeric" placeholder="123" autocomplete="cc-csc" required>
+                </label>
+              </div>
+            </section>
+
+            <section class="checkout-page" data-page="2">
+              <h2 data-i18n="confirmTitle">Bestellung pruefen</h2>
+              <div class="confirmation-box">
+                <p data-i18n="confirmText">Alles bereit. Dies ist ein Mock-Checkout, es wird keine Zahlung ausgelöst.</p>
+                <div><span data-i18n="selectedUnits">Ausgewaehlte Einheiten</span><strong id="confirmQty">1</strong></div>
+                <div><span data-i18n="confirmTotal">Gesamtsumme</span><strong id="confirmTotal">199,99 €</strong></div>
+              </div>
+              <button class="button primary wide-button" id="placeOrder" type="button" data-i18n="placeOrder">Mock-Bestellung abschliessen</button>
+              <p class="order-success" id="orderSuccess" role="status"></p>
+            </section>
+
+            <div class="form-actions">
+              <button class="button ghost" id="prevStep" type="button" data-i18n="back">Zurueck</button>
+              <button class="button primary" id="nextStep" type="button" data-i18n="continue">Weiter</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 AquaVision GmbH</p>
+      <p data-i18n="footerText">Entwickelt in Nuernberg. Gefertigt in Shenzhen.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
